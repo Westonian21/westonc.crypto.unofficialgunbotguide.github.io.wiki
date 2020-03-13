@@ -1,1 +1,0 @@
-[Home](https://github.com/Westonian21/westonc.crypto.gunbotguide.github.io/wiki/Home)
