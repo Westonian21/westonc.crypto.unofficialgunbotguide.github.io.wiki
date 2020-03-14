@@ -4,6 +4,4 @@ If you just purchased Gunbot and are looking for help getting it set up, talk to
 
 [Chapter 1](https://github.com/Westonian21/westonc.crypto.gunbotguide.github.io/wiki/Chapter-1)
 
-[Chapter 2](https://github.com/Westonian21/westonc.crypto.gunbotguide.github.io/wiki/Chapter-2)
-
-[Chapter 3](https://github.com/Westonian21/westonc.crypto.gunbotguide.github.io/wiki/Chapter-3)
+[Wiki Contents](https://github.com/Westonian21/westonc.crypto.gunbotguide.github.io/wiki/Wiki-Contents)
