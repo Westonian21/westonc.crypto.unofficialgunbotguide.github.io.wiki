@@ -1,0 +1,1 @@
+Bitcoin is considered a decentralized currency that is based on blockchain technology.
