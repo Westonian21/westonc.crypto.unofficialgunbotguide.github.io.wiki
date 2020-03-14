@@ -1,1 +1,3 @@
-Bitcoin is considered a decentralized currency that is based on blockchain technology.
+So to understand cryptocurrency trading, you must first understand its origins.
+
+Bitcoin is known as the first cryptocurrency. Its white paper
